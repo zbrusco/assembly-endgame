@@ -3,7 +3,7 @@
 **Assembly Endgame** is a React-based Hangman-style game where each wrong guess makes a programming language disappear from the world!
 
 <p align="center">
-  <img src="" alt="" />
+  <img src="https://github.com/user-attachments/assets/b73f3a4d-ff64-4521-bb56-6cde8b5368c4" alt="Assembly Endgame Demo" />
 </p>
 
 ---
